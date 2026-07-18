@@ -44,7 +44,7 @@ nifti2dicom \
   --mask sub-01_task-visual_zstat1.nii.gz \
   --dcmref sub-01_ref.dcm \
   --outputdir ./out_dicom \
-  --text "Mapeo Visual" \
+  --text "Mapeo FMRI" \
   --vmin 2.3 \
   --alpha 0.8
 ```
