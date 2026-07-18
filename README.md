@@ -55,15 +55,3 @@ Para garantizar la integridad de los datos en entornos hospitalarios, el script 
 El archivo DICOM de referencia no existe.
 
 El archivo DICOM no contiene la etiqueta AccessionNumber, necesaria para la trazabilidad clínica.
-
-## 🔧 Correcciones aplicadas en el empaquetado (v0.1.0)
-
-- `pipeline.py`: la llamada a `run_pipeline` en `main()` pasaba `args.dcmref`
-  duplicado en la posición de `output_dir`, desplazando todos los argumentos
-  siguientes (bug de desalineación posicional). Corregido a mapeo explícito.
-- `pipeline.py`: `os.path.exists(output_dir)` se evaluaba antes de resolver
-  el valor por defecto, causando crash si `--outputdir` no se proporcionaba.
-- `nii2dcm.py`: `matplotlib.use('Agg')` se declaraba después de importar
-  `pyplot`; puede fallar en entornos headless/contenedores. Reordenado.
-- Removidas rutas absolutas de paciente identificable del bloque `__main__`
-  de ejemplo — riesgo de PHI en control de versiones.
