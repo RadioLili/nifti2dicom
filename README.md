@@ -34,17 +34,8 @@ El proyecto sigue una arquitectura Orientada a Objetos (POO) para facilitar su m
 ## 🚀 Instalación
 
 ```bash
-pip install git+https://github.com/RadioLili/nii2dicom.git
+pip install git+https://github.com/RadioLili/nifti2dicom.git
 ```
-
-Modo desarrollo (repo clonado):
-
-```bash
-git clone https://github.com/RadioLili/nii2dicom.git
-cd nii2dicom
-pip install -e .
-```
-
 ## ▶️ Uso
 
 ```bash
