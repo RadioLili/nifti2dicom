@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nii2dicom"
+version = "0.1.0"
+description = "Convierte mapas estadísticos NIfTI (fMRIPrep/FSL) fusionados sobre anatómica a series DICOM secundarias"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+    { name = "RadioLili" }
+]
+keywords = ["nifti", "dicom", "fmriprep", "neuroimaging", "fsl", "pacs"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering :: Medical Science Apps.",
+]
+dependencies = [
+    "numpy>=1.23",
+    "nibabel>=4.0",
+    "pydicom>=2.3",
+    "matplotlib>=3.6",
+    "scipy>=1.9",
+    "Pillow>=9.0",
+]
+
+[project.scripts]
+nifti2dicom = "nii2dicom.pipeline:main"
+
+[project.urls]
+Homepage = "https://github.com/RadioLili/nii2dicom"
+Issues = "https://github.com/RadioLili/nii2dicom/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
